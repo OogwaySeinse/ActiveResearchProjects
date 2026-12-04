@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:58:29Z",
+  "generated_at": "2026-12-04T06:39:26Z",
   "total_count": 73,
   "active_count": 73,
   "sources": {
@@ -35,8 +35,8 @@
     }
   },
   "metadata": {
-    "generated_at": "2026-12-03T05:58:29Z",
-    "run_date": "2026-12-03",
+    "generated_at": "2026-12-04T06:39:26Z",
+    "run_date": "2026-12-04",
     "total_active": 73,
     "raw_records": 78,
     "duplicates_merged": 5,
@@ -136,7 +136,7 @@
     },
     "fx_source": "open.er-api.com (live)",
     "history": {
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "new_projects": 0,
       "tracked_total": 78
     },
@@ -146,9 +146,9 @@
         "label": "AI & Data Science Conferences (CORE A* / ACM / IEEE / CCF)",
         "status": "ok",
         "count": 19,
-        "duration_ms": 195,
+        "duration_ms": 368,
         "error": null,
-        "updated_at": "2026-12-03T05:58:29Z"
+        "updated_at": "2026-12-04T06:39:26Z"
       },
       {
         "name": "math_stats_conferences",
@@ -157,7 +157,7 @@
         "count": 16,
         "duration_ms": 0,
         "error": null,
-        "updated_at": "2026-12-03T05:58:29Z"
+        "updated_at": "2026-12-04T06:39:26Z"
       },
       {
         "name": "finance_econ_conferences",
@@ -166,16 +166,16 @@
         "count": 15,
         "duration_ms": 0,
         "error": null,
-        "updated_at": "2026-12-03T05:58:29Z"
+        "updated_at": "2026-12-04T06:39:26Z"
       },
       {
         "name": "open_research_projects",
         "label": "Live Open Research Projects (Lean 4 Formalization / Polymath / AIMO / QuantEcon / I4R)",
         "status": "ok",
         "count": 11,
-        "duration_ms": 392,
+        "duration_ms": 538,
         "error": null,
-        "updated_at": "2026-12-03T05:58:29Z"
+        "updated_at": "2026-12-04T06:39:26Z"
       },
       {
         "name": "research_grants_fellowships",
@@ -184,22 +184,22 @@
         "count": 10,
         "duration_ms": 0,
         "error": null,
-        "updated_at": "2026-12-03T05:58:29Z"
+        "updated_at": "2026-12-04T06:39:26Z"
       },
       {
         "name": "workshop_research_challenges",
         "label": "Academic Workshop Challenges & Quantitative Research Benchmarks (MLContests / CrunchDAO / ENS / Kaggle)",
         "status": "ok",
         "count": 7,
-        "duration_ms": 165,
+        "duration_ms": 128,
         "error": null,
-        "updated_at": "2026-12-03T05:58:29Z"
+        "updated_at": "2026-12-04T06:39:26Z"
       }
     ]
   },
   "meta": {
-    "generated_at": "2026-12-03T05:58:29Z",
-    "run_date": "2026-12-03",
+    "generated_at": "2026-12-04T06:39:26Z",
+    "run_date": "2026-12-04",
     "total_active": 73,
     "raw_records": 78,
     "duplicates_merged": 5,
@@ -299,7 +299,7 @@
     },
     "fx_source": "open.er-api.com (live)",
     "history": {
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "new_projects": 0,
       "tracked_total": 78
     },
@@ -309,9 +309,9 @@
         "label": "AI & Data Science Conferences (CORE A* / ACM / IEEE / CCF)",
         "status": "ok",
         "count": 19,
-        "duration_ms": 195,
+        "duration_ms": 368,
         "error": null,
-        "updated_at": "2026-12-03T05:58:29Z"
+        "updated_at": "2026-12-04T06:39:26Z"
       },
       {
         "name": "math_stats_conferences",
@@ -320,7 +320,7 @@
         "count": 16,
         "duration_ms": 0,
         "error": null,
-        "updated_at": "2026-12-03T05:58:29Z"
+        "updated_at": "2026-12-04T06:39:26Z"
       },
       {
         "name": "finance_econ_conferences",
@@ -329,16 +329,16 @@
         "count": 15,
         "duration_ms": 0,
         "error": null,
-        "updated_at": "2026-12-03T05:58:29Z"
+        "updated_at": "2026-12-04T06:39:26Z"
       },
       {
         "name": "open_research_projects",
         "label": "Live Open Research Projects (Lean 4 Formalization / Polymath / AIMO / QuantEcon / I4R)",
         "status": "ok",
         "count": 11,
-        "duration_ms": 392,
+        "duration_ms": 538,
         "error": null,
-        "updated_at": "2026-12-03T05:58:29Z"
+        "updated_at": "2026-12-04T06:39:26Z"
       },
       {
         "name": "research_grants_fellowships",
@@ -347,16 +347,16 @@
         "count": 10,
         "duration_ms": 0,
         "error": null,
-        "updated_at": "2026-12-03T05:58:29Z"
+        "updated_at": "2026-12-04T06:39:26Z"
       },
       {
         "name": "workshop_research_challenges",
         "label": "Academic Workshop Challenges & Quantitative Research Benchmarks (MLContests / CrunchDAO / ENS / Kaggle)",
         "status": "ok",
         "count": 7,
-        "duration_ms": 165,
+        "duration_ms": 128,
         "error": null,
-        "updated_at": "2026-12-03T05:58:29Z"
+        "updated_at": "2026-12-04T06:39:26Z"
       }
     ]
   },
@@ -377,7 +377,7 @@
       "notification_date": "2027-02-13",
       "event_start_date": "2027-05-18",
       "event_end_date": "2027-05-22",
-      "days_remaining": 7,
+      "days_remaining": 6,
       "location": "New Haven / Atlanta / Austin, USA",
       "format": "In-Person",
       "funding_raw": "$5,000 SFS Best Paper Awards in Asset Pricing & Corporate Finance",
@@ -402,7 +402,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Finance",
         "Statistics",
@@ -443,7 +443,7 @@
       "notification_date": "2027-02-18",
       "event_start_date": "2027-07-06",
       "event_end_date": "2027-07-11",
-      "days_remaining": 12,
+      "days_remaining": 11,
       "location": "Rio de Janeiro / Bologna / New York",
       "format": "In-Person",
       "funding_raw": "Bruti-Liberati Prize + Early Career Travel Support",
@@ -469,7 +469,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Finance",
         "Mathematics"
@@ -509,7 +509,7 @@
       "notification_date": "2027-03-21",
       "event_start_date": "2027-07-14",
       "event_end_date": "2027-07-18",
-      "days_remaining": 43,
+      "days_remaining": 42,
       "location": "Bochum / London / North America",
       "format": "In-Person",
       "funding_raw": "IMS New Researcher Travel Awards ($2,500) + Hannan/Wald Lectures",
@@ -535,7 +535,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Statistics",
         "Mathematics"
@@ -575,7 +575,7 @@
       "notification_date": "2027-03-21",
       "event_start_date": "2027-06-25",
       "event_end_date": "2027-06-29",
-      "days_remaining": 43,
+      "days_remaining": 42,
       "location": "Copenhagen / Barcelona / Buenos Aires / Madison",
       "format": "In-Person",
       "funding_raw": "Review of Economic Dynamics Special Track",
@@ -601,7 +601,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Economy",
         "Finance"
@@ -641,7 +641,7 @@
       "notification_date": "2027-03-23",
       "event_start_date": "2027-06-14",
       "event_end_date": "2027-06-20",
-      "days_remaining": 45,
+      "days_remaining": 44,
       "location": "Berlin / Bengaluru / Washington D.C.",
       "format": "In-Person",
       "funding_raw": "PACMMOD Archival + Student Travel Grants ($2,000)",
@@ -667,7 +667,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Data Science"
       ],
@@ -706,7 +706,7 @@
       "notification_date": "2027-03-28",
       "event_start_date": "2027-07-06",
       "event_end_date": "2027-07-11",
-      "days_remaining": 50,
+      "days_remaining": 49,
       "location": "Cleveland / Montreal / Pittsburgh",
       "format": "Hybrid",
       "funding_raw": "SIAM SIAG/FME Early Career & Student Paper Prizes ($3,000)",
@@ -741,7 +741,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics",
         "Finance",
@@ -782,7 +782,7 @@
       "notification_date": "2027-04-03",
       "event_start_date": "2027-07-13",
       "event_end_date": "2027-07-19",
-      "days_remaining": 50,
+      "days_remaining": 49,
       "location": "Riocentro, Rio de Janeiro, Brazil",
       "format": "Hybrid",
       "funding_raw": "Peer-Reviewed Archival + Travel Grants",
@@ -811,7 +811,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Artificial Intelligence",
         "Statistics"
@@ -851,7 +851,7 @@
       "notification_date": "2027-03-29",
       "event_start_date": "2027-07-18",
       "event_end_date": "2027-07-23",
-      "days_remaining": 51,
+      "days_remaining": 50,
       "location": "Padua / Melbourne / Washington D.C.",
       "format": "Hybrid",
       "funding_raw": "ACM DL + Student Travel Awards ($2,000)",
@@ -877,7 +877,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Data Science",
         "Artificial Intelligence"
@@ -917,7 +917,7 @@
       "notification_date": null,
       "event_start_date": "2026-09-01",
       "event_end_date": "2027-07-30",
-      "days_remaining": 59,
+      "days_remaining": 58,
       "location": "Co-located with ACL / NAACL",
       "format": "Hybrid",
       "funding_raw": "Peer-Reviewed System Description Paper in ACL Anthology",
@@ -943,7 +943,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Artificial Intelligence"
       ],
@@ -982,7 +982,7 @@
       "notification_date": "2027-04-07",
       "event_start_date": "2027-08-19",
       "event_end_date": "2027-08-23",
-      "days_remaining": 60,
+      "days_remaining": 59,
       "location": "Paris / Bratislava / Zurich / Amsterdam",
       "format": "In-Person",
       "funding_raw": "€10,000 EFA Best Paper & Doctoral Tutorial Stipends",
@@ -1007,7 +1007,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Finance",
         "Economy"
@@ -1047,7 +1047,7 @@
       "notification_date": "2027-04-09",
       "event_start_date": "2027-08-01",
       "event_end_date": "2027-08-07",
-      "days_remaining": 62,
+      "days_remaining": 61,
       "location": "Boston / Nashville / Chicago, North America",
       "format": "In-Person",
       "funding_raw": "ASA/IMS Student Paper Awards & Travel Fellowships ($2,000)",
@@ -1074,7 +1074,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Statistics",
         "Mathematics",
@@ -1115,7 +1115,7 @@
       "notification_date": "2027-04-11",
       "event_start_date": "2027-07-07",
       "event_end_date": "2027-07-12",
-      "days_remaining": 64,
+      "days_remaining": 63,
       "location": "Stanford / New Haven / London",
       "format": "In-Person",
       "funding_raw": "ACM DL + Best Paper & Student Travel Grants ($2,000)",
@@ -1141,7 +1141,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Economy"
       ],
@@ -1180,7 +1180,7 @@
       "notification_date": "2027-04-12",
       "event_start_date": "2027-06-28",
       "event_end_date": "2027-07-03",
-      "days_remaining": 65,
+      "days_remaining": 64,
       "location": "Lyon / Edmonton / Montreal",
       "format": "In-Person",
       "funding_raw": "PMLR + Best Paper & Best Student Paper Awards ($4,000)",
@@ -1206,7 +1206,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Artificial Intelligence",
         "Statistics"
@@ -1246,7 +1246,7 @@
       "notification_date": "2027-04-16",
       "event_start_date": "2027-08-09",
       "event_end_date": "2027-08-14",
-      "days_remaining": 69,
+      "days_remaining": 68,
       "location": "Toronto / Barcelona / Jeju",
       "format": "In-Person",
       "funding_raw": "ACM DL + KDD Cup ($50,000) & Student Travel Awards",
@@ -1272,7 +1272,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Data Science",
         "Artificial Intelligence"
@@ -1312,7 +1312,7 @@
       "notification_date": "2027-04-18",
       "event_start_date": "2027-07-21",
       "event_end_date": "2027-07-25",
-      "days_remaining": 71,
+      "days_remaining": 70,
       "location": "Rio de Janeiro / Melbourne / Amsterdam",
       "format": "Hybrid",
       "funding_raw": "PMLR Archival + Student Travel Support",
@@ -1337,7 +1337,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Artificial Intelligence",
         "Finance",
@@ -1378,7 +1378,7 @@
       "notification_date": "2027-04-21",
       "event_start_date": "2027-08-24",
       "event_end_date": "2027-08-29",
-      "days_remaining": 74,
+      "days_remaining": 73,
       "location": "Rotterdam / Seoul / Davis / Toronto",
       "format": "In-Person",
       "funding_raw": "Frisch Medal Track & Developing Economy Scholar Travel Grants ($2,500)",
@@ -1404,7 +1404,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Economy",
         "Mathematics",
@@ -1445,7 +1445,7 @@
       "notification_date": "2027-04-21",
       "event_start_date": "2027-07-27",
       "event_end_date": "2027-08-02",
-      "days_remaining": 74,
+      "days_remaining": 73,
       "location": "Vienna / Bangkok / Toronto",
       "format": "Hybrid",
       "funding_raw": "ACL Anthology + Walker Fund Student Fellowships ($2,000)",
@@ -1472,7 +1472,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Artificial Intelligence"
       ],
@@ -1511,7 +1511,7 @@
       "notification_date": "2027-04-24",
       "event_start_date": "2027-06-28",
       "event_end_date": "2027-07-01",
-      "days_remaining": 77,
+      "days_remaining": 76,
       "location": "Sintra, Portugal",
       "format": "Hybrid",
       "funding_raw": "€10,000 ECB Young Economists Prize + Full Sintra Invitation",
@@ -1537,7 +1537,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Economy",
         "Finance"
@@ -1577,7 +1577,7 @@
       "notification_date": "2027-04-26",
       "event_start_date": "2027-05-28",
       "event_end_date": "2027-05-31",
-      "days_remaining": 79,
+      "days_remaining": 78,
       "location": "Paris / New York",
       "format": "In-Person",
       "funding_raw": "€10,000 per Selected Financial Mathematics & Economics Research Project",
@@ -1609,7 +1609,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Finance",
         "Mathematics",
@@ -1650,7 +1650,7 @@
       "notification_date": "2027-05-04",
       "event_start_date": "2027-07-12",
       "event_end_date": "2027-07-22",
-      "days_remaining": 87,
+      "days_remaining": 86,
       "location": "Gerzensee (Switzerland) / Paris / Frankfurt",
       "format": "In-Person",
       "funding_raw": "CEPR Discussion Paper Series + Central Bank Travel Support",
@@ -1675,7 +1675,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Economy",
         "Finance"
@@ -1715,7 +1715,7 @@
       "notification_date": null,
       "event_start_date": "2026-01-15",
       "event_end_date": "2027-03-31",
-      "days_remaining": 87,
+      "days_remaining": 86,
       "location": "École Normale Supérieure (ENS) Paris & Collège de France",
       "format": "Hybrid",
       "funding_raw": "ENS Academic Certificate + QRT / CFM / AMF Research Awards",
@@ -1742,7 +1742,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Finance",
         "Mathematics",
@@ -1783,7 +1783,7 @@
       "notification_date": "2027-05-05",
       "event_start_date": "2027-08-25",
       "event_end_date": "2027-08-30",
-      "days_remaining": 88,
+      "days_remaining": 87,
       "location": "London / Boston / Seoul",
       "format": "In-Person",
       "funding_raw": "PVLDB Journal Archival + Travel Fellowships",
@@ -1809,7 +1809,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Data Science"
       ],
@@ -1848,7 +1848,7 @@
       "notification_date": "2027-05-29",
       "event_start_date": "2027-07-07",
       "event_end_date": "2027-07-26",
-      "days_remaining": 112,
+      "days_remaining": 111,
       "location": "Cambridge, Massachusetts, USA",
       "format": "Hybrid",
       "funding_raw": "NBER Working Paper Distribution + Travel Reimbursement",
@@ -1874,7 +1874,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Economy",
         "Finance"
@@ -1914,7 +1914,7 @@
       "notification_date": null,
       "event_start_date": "2026-01-01",
       "event_end_date": "2027-12-31",
-      "days_remaining": 118,
+      "days_remaining": 117,
       "location": "Ottawa / Oslo / Chicago / London / Global",
       "format": "Hybrid",
       "funding_raw": "Co-Authored Meta-Paper in Top Economics Journals + Travel Support",
@@ -1941,7 +1941,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Economy",
         "Finance",
@@ -1982,7 +1982,7 @@
       "notification_date": "2027-06-09",
       "event_start_date": "2027-09-07",
       "event_end_date": "2027-09-11",
-      "days_remaining": 123,
+      "days_remaining": 122,
       "location": "Edinburgh / Bournemouth / Belfast, UK",
       "format": "In-Person",
       "funding_raw": "JRSS Discussion Track + RSS Early Career Bursaries",
@@ -2008,7 +2008,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Statistics"
       ],
@@ -2047,7 +2047,7 @@
       "notification_date": "2027-06-14",
       "event_start_date": "2027-11-02",
       "event_end_date": "2027-11-06",
-      "days_remaining": 128,
+      "days_remaining": 127,
       "location": "Sydney / Chicago / Santa Cruz",
       "format": "In-Person",
       "funding_raw": "IEEE Xplore + Machtey Award & Student Travel Grants ($2,000)",
@@ -2073,7 +2073,7 @@
       ],
       "first_seen_at": "2026-11-07",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics",
         "Statistics"
@@ -2113,7 +2113,7 @@
       "notification_date": null,
       "event_start_date": "2026-01-01",
       "event_end_date": "2027-07-15",
-      "days_remaining": 133,
+      "days_remaining": 132,
       "location": "Global / IMO Host Venue",
       "format": "Virtual / Global",
       "funding_raw": "$10,000,000 Total AIMO Prize Pool ($2.1M Progress Prizes)",
@@ -2139,7 +2139,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics",
         "Artificial Intelligence"
@@ -2179,7 +2179,7 @@
       "notification_date": "2027-06-25",
       "event_start_date": "2027-09-22",
       "event_end_date": "2027-09-27",
-      "days_remaining": 139,
+      "days_remaining": 138,
       "location": "Prague / Bari / Minneapolis",
       "format": "Hybrid",
       "funding_raw": "ACM DL + RecSys Challenge Prize ($20,000)",
@@ -2204,7 +2204,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Data Science"
       ],
@@ -2243,7 +2243,7 @@
       "notification_date": null,
       "event_start_date": "2026-11-01",
       "event_end_date": "2027-09-12",
-      "days_remaining": 143,
+      "days_remaining": 142,
       "location": "Madrid / Grenoble / Bologna, Europe",
       "format": "In-Person",
       "funding_raw": "Springer LNCS Proceedings & CEUR-WS Working Notes Publication",
@@ -2268,7 +2268,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Data Science",
         "Mathematics"
@@ -2308,7 +2308,7 @@
       "notification_date": "2027-07-24",
       "event_start_date": "2027-10-26",
       "event_end_date": "2027-10-31",
-      "days_remaining": 168,
+      "days_remaining": 167,
       "location": "Seoul / Montreal / Analytical Hub",
       "format": "In-Person",
       "funding_raw": "ACM DL + AnalytiCup Data Science Prizes ($10,000)",
@@ -2333,7 +2333,7 @@
       ],
       "first_seen_at": "2026-11-01",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Data Science"
       ],
@@ -2372,7 +2372,7 @@
       "notification_date": "2027-08-19",
       "event_start_date": "2027-11-10",
       "event_end_date": "2027-11-15",
-      "days_remaining": 194,
+      "days_remaining": 193,
       "location": "Suzhou / Miami / Singapore",
       "format": "Hybrid",
       "funding_raw": "ACL Anthology + Best Paper & D&I Awards ($2,000)",
@@ -2399,7 +2399,7 @@
       ],
       "first_seen_at": "2026-11-16",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Artificial Intelligence"
       ],
@@ -2438,7 +2438,7 @@
       "notification_date": "2027-08-19",
       "event_start_date": "2027-11-18",
       "event_end_date": "2027-11-22",
-      "days_remaining": 194,
+      "days_remaining": 193,
       "location": "Washington D.C. / Abu Dhabi / Shanghai",
       "format": "In-Person",
       "funding_raw": "IEEE Xplore + Best Paper & Student Travel Awards",
@@ -2464,7 +2464,7 @@
       ],
       "first_seen_at": "2026-11-23",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Data Science",
         "Statistics"
@@ -2504,7 +2504,7 @@
       "notification_date": "2027-09-25",
       "event_start_date": "2027-11-14",
       "event_end_date": "2027-11-18",
-      "days_remaining": 231,
+      "days_remaining": 230,
       "location": "Singapore / New York / London",
       "format": "Hybrid",
       "funding_raw": "ACM DL + Best Paper & FinLLM Workshop Challenges ($15,000)",
@@ -2530,7 +2530,7 @@
       ],
       "first_seen_at": "2026-11-19",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Finance",
         "Artificial Intelligence"
@@ -2570,7 +2570,7 @@
       "notification_date": null,
       "event_start_date": "2026-03-01",
       "event_end_date": "2026-12-15",
-      "days_remaining": 362,
+      "days_remaining": 361,
       "location": "Virtual / Global",
       "format": "Virtual / Global",
       "funding_raw": "$1,000,000+ ARC-AGI-2 Grand Prize & Paper Awards",
@@ -2595,7 +2595,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Artificial Intelligence"
       ],
@@ -2660,7 +2660,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -2725,7 +2725,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics",
         "Finance",
@@ -2792,7 +2792,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Artificial Intelligence",
         "Mathematics"
@@ -2859,7 +2859,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics",
         "Statistics"
@@ -2925,7 +2925,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Statistics",
         "Mathematics",
@@ -2990,7 +2990,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -3055,7 +3055,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Statistics",
         "Mathematics",
@@ -3122,7 +3122,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Economy",
         "Mathematics",
@@ -3189,7 +3189,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Economy",
         "Statistics",
@@ -3255,7 +3255,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Finance"
       ],
@@ -3319,7 +3319,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Finance",
         "Mathematics"
@@ -3384,7 +3384,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Finance",
         "Statistics",
@@ -3451,7 +3451,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Economy",
         "Finance"
@@ -3516,7 +3516,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -3574,13 +3574,13 @@
         "measure-theory"
       ],
       "description": "Open formalization of generalized Carleson theorems on doubling metric measure spaces and almost-everywhere convergence of Fourier series in Lean 4.",
-      "participants_count": 117,
+      "participants_count": 118,
       "sources": [
         "open_research_projects"
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics",
         "Statistics"
@@ -3645,7 +3645,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Statistics",
         "Artificial Intelligence",
@@ -3711,7 +3711,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -3776,7 +3776,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics",
         "Statistics"
@@ -3841,7 +3841,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Data Science",
         "Finance",
@@ -3907,7 +3907,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -3971,7 +3971,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -4010,7 +4010,7 @@
       "notification_date": "2026-07-19",
       "event_start_date": "2026-12-06",
       "event_end_date": "2026-12-12",
-      "days_remaining": 3,
+      "days_remaining": 2,
       "location": "San Diego / Vancouver, North America",
       "format": "Hybrid",
       "funding_raw": "Publication + Student/Scholar Travel Awards ($2,500)",
@@ -4036,7 +4036,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Artificial Intelligence",
         "Statistics"
@@ -4076,7 +4076,7 @@
       "notification_date": "2026-05-19",
       "event_start_date": "2027-01-03",
       "event_end_date": "2027-01-06",
-      "days_remaining": 31,
+      "days_remaining": 30,
       "location": "Philadelphia / San Francisco / Boston, USA",
       "format": "In-Person",
       "funding_raw": "Brattle Group & Dimensional Fund Advisors Prizes ($25,000) + PhD Travel Grants",
@@ -4101,7 +4101,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Finance",
         "Economy"
@@ -4141,7 +4141,7 @@
       "notification_date": "2026-06-19",
       "event_start_date": "2027-01-03",
       "event_end_date": "2027-01-06",
-      "days_remaining": 31,
+      "days_remaining": 30,
       "location": "Philadelphia / San Francisco / Atlanta, USA",
       "format": "In-Person",
       "funding_raw": "AEA Papers and Proceedings Publication",
@@ -4168,7 +4168,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Economy",
         "Statistics"
@@ -4208,7 +4208,7 @@
       "notification_date": "2026-11-14",
       "event_start_date": "2027-01-06",
       "event_end_date": "2027-01-10",
-      "days_remaining": 34,
+      "days_remaining": 33,
       "location": "Washington D.C. / Seattle / Boston, USA",
       "format": "In-Person",
       "funding_raw": "AMS Graduate & Postdoc Travel Grants ($1,500)",
@@ -4235,7 +4235,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -4274,7 +4274,7 @@
       "notification_date": "2026-12-29",
       "event_start_date": "2027-01-12",
       "event_end_date": "2027-06-11",
-      "days_remaining": 40,
+      "days_remaining": 39,
       "location": "Cambridge, United Kingdom",
       "format": "Hybrid",
       "funding_raw": "£18,000 Visiting Rothschild / Kirk Fellowship + Accommodation",
@@ -4300,7 +4300,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics",
         "Statistics",
@@ -4341,7 +4341,7 @@
       "notification_date": "2026-12-05",
       "event_start_date": "2027-01-19",
       "event_end_date": "2027-05-14",
-      "days_remaining": 47,
+      "days_remaining": 46,
       "location": "Berkeley, California, USA",
       "format": "In-Person",
       "funding_raw": "$45,000 Research Professor / Postdoc Residency Stipend",
@@ -4368,7 +4368,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -4407,7 +4407,7 @@
       "notification_date": "2026-12-24",
       "event_start_date": "2027-02-01",
       "event_end_date": "2027-05-12",
-      "days_remaining": 60,
+      "days_remaining": 59,
       "location": "Providence (Brown University), Rhode Island, USA",
       "format": "Hybrid",
       "funding_raw": "$12,000 Simons / NSF Visiting Researcher Support",
@@ -4432,7 +4432,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -4471,7 +4471,7 @@
       "notification_date": "2026-10-19",
       "event_start_date": "2027-02-22",
       "event_end_date": "2027-03-01",
-      "days_remaining": 81,
+      "days_remaining": 80,
       "location": "Philadelphia / Vancouver / North America",
       "format": "In-Person",
       "funding_raw": "AAAI Proceedings + Student Scholarship Program ($1,500)",
@@ -4498,7 +4498,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Artificial Intelligence"
       ],
@@ -4537,7 +4537,7 @@
       "notification_date": "2026-10-18",
       "event_start_date": "2027-03-10",
       "event_end_date": "2027-03-15",
-      "days_remaining": 97,
+      "days_remaining": 96,
       "location": "Hannover / Boise / Mérida",
       "format": "In-Person",
       "funding_raw": "ACM DL + WSDM Cup Challenges ($15,000)",
@@ -4563,7 +4563,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Data Science"
       ],
@@ -4602,7 +4602,7 @@
       "notification_date": "2027-02-01",
       "event_start_date": "2027-03-15",
       "event_end_date": "2027-06-08",
-      "days_remaining": 102,
+      "days_remaining": 101,
       "location": "Los Angeles (UCLA), California, USA",
       "format": "In-Person",
       "funding_raw": "$15,000 Travel, Per-Diem & Residence Support (NSF)",
@@ -4628,7 +4628,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -4667,7 +4667,7 @@
       "notification_date": "2026-12-19",
       "event_start_date": "2027-03-15",
       "event_end_date": "2027-03-19",
-      "days_remaining": 102,
+      "days_remaining": 101,
       "location": "Indianapolis / New Orleans / Baltimore, USA",
       "format": "In-Person",
       "funding_raw": "ENAR Distinguished Student Paper Awards ($1,500)",
@@ -4693,7 +4693,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Statistics"
       ],
@@ -4732,7 +4732,7 @@
       "notification_date": "2026-12-26",
       "event_start_date": "2027-04-14",
       "event_end_date": "2027-04-17",
-      "days_remaining": 132,
+      "days_remaining": 131,
       "location": "Zurich / Boston / Lausanne",
       "format": "Hybrid",
       "funding_raw": "PMLR Archival + Student Travel Fellowships",
@@ -4758,7 +4758,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Statistics",
         "Artificial Intelligence",
@@ -4799,7 +4799,7 @@
       "notification_date": "2026-12-06",
       "event_start_date": "2027-04-24",
       "event_end_date": "2027-04-29",
-      "days_remaining": 142,
+      "days_remaining": 141,
       "location": "Singapore / Vienna / Rio de Janeiro",
       "format": "Hybrid",
       "funding_raw": "OpenReview Archival + Travel Fellowships ($2,000)",
@@ -4825,7 +4825,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Artificial Intelligence"
       ],
@@ -4864,7 +4864,7 @@
       "notification_date": "2026-12-14",
       "event_start_date": "2027-05-03",
       "event_end_date": "2027-05-06",
-      "days_remaining": 151,
+      "days_remaining": 150,
       "location": "Phuket / Valencia / Tangier",
       "format": "Hybrid",
       "funding_raw": "PMLR Archival + Student Travel Grants ($1,500)",
@@ -4890,7 +4890,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Artificial Intelligence",
         "Mathematics",
@@ -4931,7 +4931,7 @@
       "notification_date": "2027-01-18",
       "event_start_date": "2027-06-14",
       "event_end_date": "2027-06-19",
-      "days_remaining": 193,
+      "days_remaining": 192,
       "location": "Nashville / Seattle / Denver, USA",
       "format": "Hybrid",
       "funding_raw": "IEEE/CVF Archival + Best Paper Awards ($10,000)",
@@ -4957,7 +4957,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Artificial Intelligence"
       ],
@@ -4996,7 +4996,7 @@
       "notification_date": "2027-01-19",
       "event_start_date": "2027-06-21",
       "event_end_date": "2027-06-25",
-      "days_remaining": 200,
+      "days_remaining": 199,
       "location": "Snowbird / Huntington Beach / Seattle",
       "format": "In-Person",
       "funding_raw": "$10,000 Cubist Systematic & Two Sigma Best Paper Awards",
@@ -5021,7 +5021,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Finance"
       ],
@@ -5060,7 +5060,7 @@
       "notification_date": "2027-01-12",
       "event_start_date": "2027-06-21",
       "event_end_date": "2027-06-26",
-      "days_remaining": 200,
+      "days_remaining": 199,
       "location": "Prague / Salt Lake City / Vancouver",
       "format": "In-Person",
       "funding_raw": "ACM DL + Danny Lewin Best Student Paper & Travel Grants ($2,000)",
@@ -5086,7 +5086,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics",
         "Finance"
@@ -5126,7 +5126,7 @@
       "notification_date": "2027-01-29",
       "event_start_date": "2027-06-28",
       "event_end_date": "2027-07-04",
-      "days_remaining": 207,
+      "days_remaining": 206,
       "location": "Nagoya / Venice / Montreal",
       "format": "In-Person",
       "funding_raw": "Savage Award ($3,000) + Junior Bayesian Travel Grants",
@@ -5152,7 +5152,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Statistics"
       ],
@@ -5193,7 +5193,7 @@
       "notification_date": "2027-02-13",
       "event_start_date": "2027-05-18",
       "event_end_date": "2027-05-22",
-      "days_remaining": 7,
+      "days_remaining": 6,
       "location": "New Haven / Atlanta / Austin, USA",
       "format": "In-Person",
       "funding_raw": "$5,000 SFS Best Paper Awards in Asset Pricing & Corporate Finance",
@@ -5218,7 +5218,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Finance",
         "Statistics",
@@ -5259,7 +5259,7 @@
       "notification_date": "2027-02-18",
       "event_start_date": "2027-07-06",
       "event_end_date": "2027-07-11",
-      "days_remaining": 12,
+      "days_remaining": 11,
       "location": "Rio de Janeiro / Bologna / New York",
       "format": "In-Person",
       "funding_raw": "Bruti-Liberati Prize + Early Career Travel Support",
@@ -5285,7 +5285,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Finance",
         "Mathematics"
@@ -5325,7 +5325,7 @@
       "notification_date": "2027-03-21",
       "event_start_date": "2027-07-14",
       "event_end_date": "2027-07-18",
-      "days_remaining": 43,
+      "days_remaining": 42,
       "location": "Bochum / London / North America",
       "format": "In-Person",
       "funding_raw": "IMS New Researcher Travel Awards ($2,500) + Hannan/Wald Lectures",
@@ -5351,7 +5351,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Statistics",
         "Mathematics"
@@ -5391,7 +5391,7 @@
       "notification_date": "2027-03-21",
       "event_start_date": "2027-06-25",
       "event_end_date": "2027-06-29",
-      "days_remaining": 43,
+      "days_remaining": 42,
       "location": "Copenhagen / Barcelona / Buenos Aires / Madison",
       "format": "In-Person",
       "funding_raw": "Review of Economic Dynamics Special Track",
@@ -5417,7 +5417,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Economy",
         "Finance"
@@ -5457,7 +5457,7 @@
       "notification_date": "2027-03-23",
       "event_start_date": "2027-06-14",
       "event_end_date": "2027-06-20",
-      "days_remaining": 45,
+      "days_remaining": 44,
       "location": "Berlin / Bengaluru / Washington D.C.",
       "format": "In-Person",
       "funding_raw": "PACMMOD Archival + Student Travel Grants ($2,000)",
@@ -5483,7 +5483,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Data Science"
       ],
@@ -5522,7 +5522,7 @@
       "notification_date": "2027-03-28",
       "event_start_date": "2027-07-06",
       "event_end_date": "2027-07-11",
-      "days_remaining": 50,
+      "days_remaining": 49,
       "location": "Cleveland / Montreal / Pittsburgh",
       "format": "Hybrid",
       "funding_raw": "SIAM SIAG/FME Early Career & Student Paper Prizes ($3,000)",
@@ -5557,7 +5557,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics",
         "Finance",
@@ -5598,7 +5598,7 @@
       "notification_date": "2027-04-03",
       "event_start_date": "2027-07-13",
       "event_end_date": "2027-07-19",
-      "days_remaining": 50,
+      "days_remaining": 49,
       "location": "Riocentro, Rio de Janeiro, Brazil",
       "format": "Hybrid",
       "funding_raw": "Peer-Reviewed Archival + Travel Grants",
@@ -5627,7 +5627,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Artificial Intelligence",
         "Statistics"
@@ -5667,7 +5667,7 @@
       "notification_date": "2027-03-29",
       "event_start_date": "2027-07-18",
       "event_end_date": "2027-07-23",
-      "days_remaining": 51,
+      "days_remaining": 50,
       "location": "Padua / Melbourne / Washington D.C.",
       "format": "Hybrid",
       "funding_raw": "ACM DL + Student Travel Awards ($2,000)",
@@ -5693,7 +5693,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Data Science",
         "Artificial Intelligence"
@@ -5733,7 +5733,7 @@
       "notification_date": null,
       "event_start_date": "2026-09-01",
       "event_end_date": "2027-07-30",
-      "days_remaining": 59,
+      "days_remaining": 58,
       "location": "Co-located with ACL / NAACL",
       "format": "Hybrid",
       "funding_raw": "Peer-Reviewed System Description Paper in ACL Anthology",
@@ -5759,7 +5759,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Artificial Intelligence"
       ],
@@ -5798,7 +5798,7 @@
       "notification_date": "2027-04-07",
       "event_start_date": "2027-08-19",
       "event_end_date": "2027-08-23",
-      "days_remaining": 60,
+      "days_remaining": 59,
       "location": "Paris / Bratislava / Zurich / Amsterdam",
       "format": "In-Person",
       "funding_raw": "€10,000 EFA Best Paper & Doctoral Tutorial Stipends",
@@ -5823,7 +5823,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Finance",
         "Economy"
@@ -5863,7 +5863,7 @@
       "notification_date": "2027-04-09",
       "event_start_date": "2027-08-01",
       "event_end_date": "2027-08-07",
-      "days_remaining": 62,
+      "days_remaining": 61,
       "location": "Boston / Nashville / Chicago, North America",
       "format": "In-Person",
       "funding_raw": "ASA/IMS Student Paper Awards & Travel Fellowships ($2,000)",
@@ -5890,7 +5890,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Statistics",
         "Mathematics",
@@ -5931,7 +5931,7 @@
       "notification_date": "2027-04-11",
       "event_start_date": "2027-07-07",
       "event_end_date": "2027-07-12",
-      "days_remaining": 64,
+      "days_remaining": 63,
       "location": "Stanford / New Haven / London",
       "format": "In-Person",
       "funding_raw": "ACM DL + Best Paper & Student Travel Grants ($2,000)",
@@ -5957,7 +5957,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Economy"
       ],
@@ -5996,7 +5996,7 @@
       "notification_date": "2027-04-12",
       "event_start_date": "2027-06-28",
       "event_end_date": "2027-07-03",
-      "days_remaining": 65,
+      "days_remaining": 64,
       "location": "Lyon / Edmonton / Montreal",
       "format": "In-Person",
       "funding_raw": "PMLR + Best Paper & Best Student Paper Awards ($4,000)",
@@ -6022,7 +6022,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Artificial Intelligence",
         "Statistics"
@@ -6062,7 +6062,7 @@
       "notification_date": "2027-04-16",
       "event_start_date": "2027-08-09",
       "event_end_date": "2027-08-14",
-      "days_remaining": 69,
+      "days_remaining": 68,
       "location": "Toronto / Barcelona / Jeju",
       "format": "In-Person",
       "funding_raw": "ACM DL + KDD Cup ($50,000) & Student Travel Awards",
@@ -6088,7 +6088,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Data Science",
         "Artificial Intelligence"
@@ -6128,7 +6128,7 @@
       "notification_date": "2027-04-18",
       "event_start_date": "2027-07-21",
       "event_end_date": "2027-07-25",
-      "days_remaining": 71,
+      "days_remaining": 70,
       "location": "Rio de Janeiro / Melbourne / Amsterdam",
       "format": "Hybrid",
       "funding_raw": "PMLR Archival + Student Travel Support",
@@ -6153,7 +6153,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Artificial Intelligence",
         "Finance",
@@ -6194,7 +6194,7 @@
       "notification_date": "2027-04-21",
       "event_start_date": "2027-08-24",
       "event_end_date": "2027-08-29",
-      "days_remaining": 74,
+      "days_remaining": 73,
       "location": "Rotterdam / Seoul / Davis / Toronto",
       "format": "In-Person",
       "funding_raw": "Frisch Medal Track & Developing Economy Scholar Travel Grants ($2,500)",
@@ -6220,7 +6220,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Economy",
         "Mathematics",
@@ -6261,7 +6261,7 @@
       "notification_date": "2027-04-21",
       "event_start_date": "2027-07-27",
       "event_end_date": "2027-08-02",
-      "days_remaining": 74,
+      "days_remaining": 73,
       "location": "Vienna / Bangkok / Toronto",
       "format": "Hybrid",
       "funding_raw": "ACL Anthology + Walker Fund Student Fellowships ($2,000)",
@@ -6288,7 +6288,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Artificial Intelligence"
       ],
@@ -6327,7 +6327,7 @@
       "notification_date": "2027-04-24",
       "event_start_date": "2027-06-28",
       "event_end_date": "2027-07-01",
-      "days_remaining": 77,
+      "days_remaining": 76,
       "location": "Sintra, Portugal",
       "format": "Hybrid",
       "funding_raw": "€10,000 ECB Young Economists Prize + Full Sintra Invitation",
@@ -6353,7 +6353,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Economy",
         "Finance"
@@ -6393,7 +6393,7 @@
       "notification_date": "2027-04-26",
       "event_start_date": "2027-05-28",
       "event_end_date": "2027-05-31",
-      "days_remaining": 79,
+      "days_remaining": 78,
       "location": "Paris / New York",
       "format": "In-Person",
       "funding_raw": "€10,000 per Selected Financial Mathematics & Economics Research Project",
@@ -6425,7 +6425,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Finance",
         "Mathematics",
@@ -6466,7 +6466,7 @@
       "notification_date": "2027-05-04",
       "event_start_date": "2027-07-12",
       "event_end_date": "2027-07-22",
-      "days_remaining": 87,
+      "days_remaining": 86,
       "location": "Gerzensee (Switzerland) / Paris / Frankfurt",
       "format": "In-Person",
       "funding_raw": "CEPR Discussion Paper Series + Central Bank Travel Support",
@@ -6491,7 +6491,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Economy",
         "Finance"
@@ -6531,7 +6531,7 @@
       "notification_date": null,
       "event_start_date": "2026-01-15",
       "event_end_date": "2027-03-31",
-      "days_remaining": 87,
+      "days_remaining": 86,
       "location": "École Normale Supérieure (ENS) Paris & Collège de France",
       "format": "Hybrid",
       "funding_raw": "ENS Academic Certificate + QRT / CFM / AMF Research Awards",
@@ -6558,7 +6558,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Finance",
         "Mathematics",
@@ -6599,7 +6599,7 @@
       "notification_date": "2027-05-05",
       "event_start_date": "2027-08-25",
       "event_end_date": "2027-08-30",
-      "days_remaining": 88,
+      "days_remaining": 87,
       "location": "London / Boston / Seoul",
       "format": "In-Person",
       "funding_raw": "PVLDB Journal Archival + Travel Fellowships",
@@ -6625,7 +6625,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Data Science"
       ],
@@ -6664,7 +6664,7 @@
       "notification_date": "2027-05-29",
       "event_start_date": "2027-07-07",
       "event_end_date": "2027-07-26",
-      "days_remaining": 112,
+      "days_remaining": 111,
       "location": "Cambridge, Massachusetts, USA",
       "format": "Hybrid",
       "funding_raw": "NBER Working Paper Distribution + Travel Reimbursement",
@@ -6690,7 +6690,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Economy",
         "Finance"
@@ -6730,7 +6730,7 @@
       "notification_date": null,
       "event_start_date": "2026-01-01",
       "event_end_date": "2027-12-31",
-      "days_remaining": 118,
+      "days_remaining": 117,
       "location": "Ottawa / Oslo / Chicago / London / Global",
       "format": "Hybrid",
       "funding_raw": "Co-Authored Meta-Paper in Top Economics Journals + Travel Support",
@@ -6757,7 +6757,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Economy",
         "Finance",
@@ -6798,7 +6798,7 @@
       "notification_date": "2027-06-09",
       "event_start_date": "2027-09-07",
       "event_end_date": "2027-09-11",
-      "days_remaining": 123,
+      "days_remaining": 122,
       "location": "Edinburgh / Bournemouth / Belfast, UK",
       "format": "In-Person",
       "funding_raw": "JRSS Discussion Track + RSS Early Career Bursaries",
@@ -6824,7 +6824,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Statistics"
       ],
@@ -6863,7 +6863,7 @@
       "notification_date": "2027-06-14",
       "event_start_date": "2027-11-02",
       "event_end_date": "2027-11-06",
-      "days_remaining": 128,
+      "days_remaining": 127,
       "location": "Sydney / Chicago / Santa Cruz",
       "format": "In-Person",
       "funding_raw": "IEEE Xplore + Machtey Award & Student Travel Grants ($2,000)",
@@ -6889,7 +6889,7 @@
       ],
       "first_seen_at": "2026-11-07",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics",
         "Statistics"
@@ -6929,7 +6929,7 @@
       "notification_date": null,
       "event_start_date": "2026-01-01",
       "event_end_date": "2027-07-15",
-      "days_remaining": 133,
+      "days_remaining": 132,
       "location": "Global / IMO Host Venue",
       "format": "Virtual / Global",
       "funding_raw": "$10,000,000 Total AIMO Prize Pool ($2.1M Progress Prizes)",
@@ -6955,7 +6955,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics",
         "Artificial Intelligence"
@@ -6995,7 +6995,7 @@
       "notification_date": "2027-06-25",
       "event_start_date": "2027-09-22",
       "event_end_date": "2027-09-27",
-      "days_remaining": 139,
+      "days_remaining": 138,
       "location": "Prague / Bari / Minneapolis",
       "format": "Hybrid",
       "funding_raw": "ACM DL + RecSys Challenge Prize ($20,000)",
@@ -7020,7 +7020,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Data Science"
       ],
@@ -7059,7 +7059,7 @@
       "notification_date": null,
       "event_start_date": "2026-11-01",
       "event_end_date": "2027-09-12",
-      "days_remaining": 143,
+      "days_remaining": 142,
       "location": "Madrid / Grenoble / Bologna, Europe",
       "format": "In-Person",
       "funding_raw": "Springer LNCS Proceedings & CEUR-WS Working Notes Publication",
@@ -7084,7 +7084,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Data Science",
         "Mathematics"
@@ -7124,7 +7124,7 @@
       "notification_date": "2027-07-24",
       "event_start_date": "2027-10-26",
       "event_end_date": "2027-10-31",
-      "days_remaining": 168,
+      "days_remaining": 167,
       "location": "Seoul / Montreal / Analytical Hub",
       "format": "In-Person",
       "funding_raw": "ACM DL + AnalytiCup Data Science Prizes ($10,000)",
@@ -7149,7 +7149,7 @@
       ],
       "first_seen_at": "2026-11-01",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Data Science"
       ],
@@ -7188,7 +7188,7 @@
       "notification_date": "2027-08-19",
       "event_start_date": "2027-11-10",
       "event_end_date": "2027-11-15",
-      "days_remaining": 194,
+      "days_remaining": 193,
       "location": "Suzhou / Miami / Singapore",
       "format": "Hybrid",
       "funding_raw": "ACL Anthology + Best Paper & D&I Awards ($2,000)",
@@ -7215,7 +7215,7 @@
       ],
       "first_seen_at": "2026-11-16",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Artificial Intelligence"
       ],
@@ -7254,7 +7254,7 @@
       "notification_date": "2027-08-19",
       "event_start_date": "2027-11-18",
       "event_end_date": "2027-11-22",
-      "days_remaining": 194,
+      "days_remaining": 193,
       "location": "Washington D.C. / Abu Dhabi / Shanghai",
       "format": "In-Person",
       "funding_raw": "IEEE Xplore + Best Paper & Student Travel Awards",
@@ -7280,7 +7280,7 @@
       ],
       "first_seen_at": "2026-11-23",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Data Science",
         "Statistics"
@@ -7320,7 +7320,7 @@
       "notification_date": "2027-09-25",
       "event_start_date": "2027-11-14",
       "event_end_date": "2027-11-18",
-      "days_remaining": 231,
+      "days_remaining": 230,
       "location": "Singapore / New York / London",
       "format": "Hybrid",
       "funding_raw": "ACM DL + Best Paper & FinLLM Workshop Challenges ($15,000)",
@@ -7346,7 +7346,7 @@
       ],
       "first_seen_at": "2026-11-19",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Finance",
         "Artificial Intelligence"
@@ -7386,7 +7386,7 @@
       "notification_date": null,
       "event_start_date": "2026-03-01",
       "event_end_date": "2026-12-15",
-      "days_remaining": 362,
+      "days_remaining": 361,
       "location": "Virtual / Global",
       "format": "Virtual / Global",
       "funding_raw": "$1,000,000+ ARC-AGI-2 Grand Prize & Paper Awards",
@@ -7411,7 +7411,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Artificial Intelligence"
       ],
@@ -7476,7 +7476,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -7541,7 +7541,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics",
         "Finance",
@@ -7608,7 +7608,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Artificial Intelligence",
         "Mathematics"
@@ -7675,7 +7675,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics",
         "Statistics"
@@ -7741,7 +7741,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Statistics",
         "Mathematics",
@@ -7806,7 +7806,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -7871,7 +7871,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Statistics",
         "Mathematics",
@@ -7938,7 +7938,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Economy",
         "Mathematics",
@@ -8005,7 +8005,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Economy",
         "Statistics",
@@ -8071,7 +8071,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Finance"
       ],
@@ -8135,7 +8135,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Finance",
         "Mathematics"
@@ -8200,7 +8200,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Finance",
         "Statistics",
@@ -8267,7 +8267,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Economy",
         "Finance"
@@ -8332,7 +8332,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -8390,13 +8390,13 @@
         "measure-theory"
       ],
       "description": "Open formalization of generalized Carleson theorems on doubling metric measure spaces and almost-everywhere convergence of Fourier series in Lean 4.",
-      "participants_count": 117,
+      "participants_count": 118,
       "sources": [
         "open_research_projects"
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics",
         "Statistics"
@@ -8461,7 +8461,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Statistics",
         "Artificial Intelligence",
@@ -8527,7 +8527,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -8592,7 +8592,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics",
         "Statistics"
@@ -8657,7 +8657,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:31Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Data Science",
         "Finance",
@@ -8723,7 +8723,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -8787,7 +8787,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -8826,7 +8826,7 @@
       "notification_date": "2026-07-19",
       "event_start_date": "2026-12-06",
       "event_end_date": "2026-12-12",
-      "days_remaining": 3,
+      "days_remaining": 2,
       "location": "San Diego / Vancouver, North America",
       "format": "Hybrid",
       "funding_raw": "Publication + Student/Scholar Travel Awards ($2,500)",
@@ -8852,7 +8852,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Artificial Intelligence",
         "Statistics"
@@ -8892,7 +8892,7 @@
       "notification_date": "2026-05-19",
       "event_start_date": "2027-01-03",
       "event_end_date": "2027-01-06",
-      "days_remaining": 31,
+      "days_remaining": 30,
       "location": "Philadelphia / San Francisco / Boston, USA",
       "format": "In-Person",
       "funding_raw": "Brattle Group & Dimensional Fund Advisors Prizes ($25,000) + PhD Travel Grants",
@@ -8917,7 +8917,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Finance",
         "Economy"
@@ -8957,7 +8957,7 @@
       "notification_date": "2026-06-19",
       "event_start_date": "2027-01-03",
       "event_end_date": "2027-01-06",
-      "days_remaining": 31,
+      "days_remaining": 30,
       "location": "Philadelphia / San Francisco / Atlanta, USA",
       "format": "In-Person",
       "funding_raw": "AEA Papers and Proceedings Publication",
@@ -8984,7 +8984,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Economy",
         "Statistics"
@@ -9024,7 +9024,7 @@
       "notification_date": "2026-11-14",
       "event_start_date": "2027-01-06",
       "event_end_date": "2027-01-10",
-      "days_remaining": 34,
+      "days_remaining": 33,
       "location": "Washington D.C. / Seattle / Boston, USA",
       "format": "In-Person",
       "funding_raw": "AMS Graduate & Postdoc Travel Grants ($1,500)",
@@ -9051,7 +9051,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -9090,7 +9090,7 @@
       "notification_date": "2026-12-29",
       "event_start_date": "2027-01-12",
       "event_end_date": "2027-06-11",
-      "days_remaining": 40,
+      "days_remaining": 39,
       "location": "Cambridge, United Kingdom",
       "format": "Hybrid",
       "funding_raw": "£18,000 Visiting Rothschild / Kirk Fellowship + Accommodation",
@@ -9116,7 +9116,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics",
         "Statistics",
@@ -9157,7 +9157,7 @@
       "notification_date": "2026-12-05",
       "event_start_date": "2027-01-19",
       "event_end_date": "2027-05-14",
-      "days_remaining": 47,
+      "days_remaining": 46,
       "location": "Berkeley, California, USA",
       "format": "In-Person",
       "funding_raw": "$45,000 Research Professor / Postdoc Residency Stipend",
@@ -9184,7 +9184,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -9223,7 +9223,7 @@
       "notification_date": "2026-12-24",
       "event_start_date": "2027-02-01",
       "event_end_date": "2027-05-12",
-      "days_remaining": 60,
+      "days_remaining": 59,
       "location": "Providence (Brown University), Rhode Island, USA",
       "format": "Hybrid",
       "funding_raw": "$12,000 Simons / NSF Visiting Researcher Support",
@@ -9248,7 +9248,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -9287,7 +9287,7 @@
       "notification_date": "2026-10-19",
       "event_start_date": "2027-02-22",
       "event_end_date": "2027-03-01",
-      "days_remaining": 81,
+      "days_remaining": 80,
       "location": "Philadelphia / Vancouver / North America",
       "format": "In-Person",
       "funding_raw": "AAAI Proceedings + Student Scholarship Program ($1,500)",
@@ -9314,7 +9314,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Artificial Intelligence"
       ],
@@ -9353,7 +9353,7 @@
       "notification_date": "2026-10-18",
       "event_start_date": "2027-03-10",
       "event_end_date": "2027-03-15",
-      "days_remaining": 97,
+      "days_remaining": 96,
       "location": "Hannover / Boise / Mérida",
       "format": "In-Person",
       "funding_raw": "ACM DL + WSDM Cup Challenges ($15,000)",
@@ -9379,7 +9379,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Data Science"
       ],
@@ -9418,7 +9418,7 @@
       "notification_date": "2027-02-01",
       "event_start_date": "2027-03-15",
       "event_end_date": "2027-06-08",
-      "days_remaining": 102,
+      "days_remaining": 101,
       "location": "Los Angeles (UCLA), California, USA",
       "format": "In-Person",
       "funding_raw": "$15,000 Travel, Per-Diem & Residence Support (NSF)",
@@ -9444,7 +9444,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -9483,7 +9483,7 @@
       "notification_date": "2026-12-19",
       "event_start_date": "2027-03-15",
       "event_end_date": "2027-03-19",
-      "days_remaining": 102,
+      "days_remaining": 101,
       "location": "Indianapolis / New Orleans / Baltimore, USA",
       "format": "In-Person",
       "funding_raw": "ENAR Distinguished Student Paper Awards ($1,500)",
@@ -9509,7 +9509,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Statistics"
       ],
@@ -9548,7 +9548,7 @@
       "notification_date": "2026-12-26",
       "event_start_date": "2027-04-14",
       "event_end_date": "2027-04-17",
-      "days_remaining": 132,
+      "days_remaining": 131,
       "location": "Zurich / Boston / Lausanne",
       "format": "Hybrid",
       "funding_raw": "PMLR Archival + Student Travel Fellowships",
@@ -9574,7 +9574,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Statistics",
         "Artificial Intelligence",
@@ -9615,7 +9615,7 @@
       "notification_date": "2026-12-06",
       "event_start_date": "2027-04-24",
       "event_end_date": "2027-04-29",
-      "days_remaining": 142,
+      "days_remaining": 141,
       "location": "Singapore / Vienna / Rio de Janeiro",
       "format": "Hybrid",
       "funding_raw": "OpenReview Archival + Travel Fellowships ($2,000)",
@@ -9641,7 +9641,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Artificial Intelligence"
       ],
@@ -9680,7 +9680,7 @@
       "notification_date": "2026-12-14",
       "event_start_date": "2027-05-03",
       "event_end_date": "2027-05-06",
-      "days_remaining": 151,
+      "days_remaining": 150,
       "location": "Phuket / Valencia / Tangier",
       "format": "Hybrid",
       "funding_raw": "PMLR Archival + Student Travel Grants ($1,500)",
@@ -9706,7 +9706,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Artificial Intelligence",
         "Mathematics",
@@ -9747,7 +9747,7 @@
       "notification_date": "2027-01-18",
       "event_start_date": "2027-06-14",
       "event_end_date": "2027-06-19",
-      "days_remaining": 193,
+      "days_remaining": 192,
       "location": "Nashville / Seattle / Denver, USA",
       "format": "Hybrid",
       "funding_raw": "IEEE/CVF Archival + Best Paper Awards ($10,000)",
@@ -9773,7 +9773,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:26Z",
       "disciplines": [
         "Artificial Intelligence"
       ],
@@ -9812,7 +9812,7 @@
       "notification_date": "2027-01-19",
       "event_start_date": "2027-06-21",
       "event_end_date": "2027-06-25",
-      "days_remaining": 200,
+      "days_remaining": 199,
       "location": "Snowbird / Huntington Beach / Seattle",
       "format": "In-Person",
       "funding_raw": "$10,000 Cubist Systematic & Two Sigma Best Paper Awards",
@@ -9837,7 +9837,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Finance"
       ],
@@ -9876,7 +9876,7 @@
       "notification_date": "2027-01-12",
       "event_start_date": "2027-06-21",
       "event_end_date": "2027-06-26",
-      "days_remaining": 200,
+      "days_remaining": 199,
       "location": "Prague / Salt Lake City / Vancouver",
       "format": "In-Person",
       "funding_raw": "ACM DL + Danny Lewin Best Student Paper & Travel Grants ($2,000)",
@@ -9902,7 +9902,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Mathematics",
         "Finance"
@@ -9942,7 +9942,7 @@
       "notification_date": "2027-01-29",
       "event_start_date": "2027-06-28",
       "event_end_date": "2027-07-04",
-      "days_remaining": 207,
+      "days_remaining": 206,
       "location": "Nagoya / Venice / Montreal",
       "format": "In-Person",
       "funding_raw": "Savage Award ($3,000) + Junior Bayesian Travel Grants",
@@ -9968,7 +9968,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-03T05:58:30Z",
+      "scraped_at": "2026-12-04T06:39:27Z",
       "disciplines": [
         "Statistics"
       ],
