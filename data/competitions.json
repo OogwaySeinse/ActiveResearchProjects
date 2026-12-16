@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:46:16Z",
+  "generated_at": "2026-12-16T16:31:46Z",
   "total_count": 73,
   "active_count": 73,
   "sources": {
@@ -35,7 +35,7 @@
     }
   },
   "metadata": {
-    "generated_at": "2026-12-16T01:46:16Z",
+    "generated_at": "2026-12-16T16:31:46Z",
     "run_date": "2026-12-16",
     "total_active": 73,
     "raw_records": 78,
@@ -146,9 +146,9 @@
         "label": "AI & Data Science Conferences (CORE A* / ACM / IEEE / CCF)",
         "status": "ok",
         "count": 19,
-        "duration_ms": 146,
+        "duration_ms": 172,
         "error": null,
-        "updated_at": "2026-12-16T01:46:16Z"
+        "updated_at": "2026-12-16T16:31:46Z"
       },
       {
         "name": "math_stats_conferences",
@@ -157,7 +157,7 @@
         "count": 16,
         "duration_ms": 0,
         "error": null,
-        "updated_at": "2026-12-16T01:46:16Z"
+        "updated_at": "2026-12-16T16:31:46Z"
       },
       {
         "name": "finance_econ_conferences",
@@ -166,16 +166,16 @@
         "count": 15,
         "duration_ms": 0,
         "error": null,
-        "updated_at": "2026-12-16T01:46:16Z"
+        "updated_at": "2026-12-16T16:31:46Z"
       },
       {
         "name": "open_research_projects",
         "label": "Live Open Research Projects (Lean 4 Formalization / Polymath / AIMO / QuantEcon / I4R)",
         "status": "ok",
         "count": 11,
-        "duration_ms": 205,
+        "duration_ms": 303,
         "error": null,
-        "updated_at": "2026-12-16T01:46:16Z"
+        "updated_at": "2026-12-16T16:31:46Z"
       },
       {
         "name": "research_grants_fellowships",
@@ -184,21 +184,21 @@
         "count": 10,
         "duration_ms": 0,
         "error": null,
-        "updated_at": "2026-12-16T01:46:16Z"
+        "updated_at": "2026-12-16T16:31:46Z"
       },
       {
         "name": "workshop_research_challenges",
         "label": "Academic Workshop Challenges & Quantitative Research Benchmarks (MLContests / CrunchDAO / ENS / Kaggle)",
         "status": "ok",
         "count": 7,
-        "duration_ms": 112,
+        "duration_ms": 52,
         "error": null,
-        "updated_at": "2026-12-16T01:46:16Z"
+        "updated_at": "2026-12-16T16:31:46Z"
       }
     ]
   },
   "meta": {
-    "generated_at": "2026-12-16T01:46:16Z",
+    "generated_at": "2026-12-16T16:31:46Z",
     "run_date": "2026-12-16",
     "total_active": 73,
     "raw_records": 78,
@@ -309,9 +309,9 @@
         "label": "AI & Data Science Conferences (CORE A* / ACM / IEEE / CCF)",
         "status": "ok",
         "count": 19,
-        "duration_ms": 146,
+        "duration_ms": 172,
         "error": null,
-        "updated_at": "2026-12-16T01:46:16Z"
+        "updated_at": "2026-12-16T16:31:46Z"
       },
       {
         "name": "math_stats_conferences",
@@ -320,7 +320,7 @@
         "count": 16,
         "duration_ms": 0,
         "error": null,
-        "updated_at": "2026-12-16T01:46:16Z"
+        "updated_at": "2026-12-16T16:31:46Z"
       },
       {
         "name": "finance_econ_conferences",
@@ -329,16 +329,16 @@
         "count": 15,
         "duration_ms": 0,
         "error": null,
-        "updated_at": "2026-12-16T01:46:16Z"
+        "updated_at": "2026-12-16T16:31:46Z"
       },
       {
         "name": "open_research_projects",
         "label": "Live Open Research Projects (Lean 4 Formalization / Polymath / AIMO / QuantEcon / I4R)",
         "status": "ok",
         "count": 11,
-        "duration_ms": 205,
+        "duration_ms": 303,
         "error": null,
-        "updated_at": "2026-12-16T01:46:16Z"
+        "updated_at": "2026-12-16T16:31:46Z"
       },
       {
         "name": "research_grants_fellowships",
@@ -347,16 +347,16 @@
         "count": 10,
         "duration_ms": 0,
         "error": null,
-        "updated_at": "2026-12-16T01:46:16Z"
+        "updated_at": "2026-12-16T16:31:46Z"
       },
       {
         "name": "workshop_research_challenges",
         "label": "Academic Workshop Challenges & Quantitative Research Benchmarks (MLContests / CrunchDAO / ENS / Kaggle)",
         "status": "ok",
         "count": 7,
-        "duration_ms": 112,
+        "duration_ms": 52,
         "error": null,
-        "updated_at": "2026-12-16T01:46:16Z"
+        "updated_at": "2026-12-16T16:31:46Z"
       }
     ]
   },
@@ -403,7 +403,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Statistics",
         "Mathematics"
@@ -469,7 +469,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Economy",
         "Finance"
@@ -535,7 +535,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Data Science"
       ],
@@ -609,7 +609,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics",
         "Finance",
@@ -679,7 +679,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Artificial Intelligence",
         "Statistics"
@@ -745,7 +745,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Data Science",
         "Artificial Intelligence"
@@ -811,7 +811,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Artificial Intelligence"
       ],
@@ -875,7 +875,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Finance",
         "Economy"
@@ -942,7 +942,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Statistics",
         "Mathematics",
@@ -1009,7 +1009,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Economy"
       ],
@@ -1074,7 +1074,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Artificial Intelligence",
         "Statistics"
@@ -1140,7 +1140,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Data Science",
         "Artificial Intelligence"
@@ -1205,7 +1205,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Artificial Intelligence",
         "Finance",
@@ -1272,7 +1272,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Economy",
         "Mathematics",
@@ -1340,7 +1340,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Artificial Intelligence"
       ],
@@ -1405,7 +1405,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Economy",
         "Finance"
@@ -1477,7 +1477,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Finance",
         "Mathematics",
@@ -1543,7 +1543,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Economy",
         "Finance"
@@ -1610,7 +1610,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Finance",
         "Mathematics",
@@ -1677,7 +1677,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Data Science"
       ],
@@ -1742,7 +1742,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Economy",
         "Finance"
@@ -1809,7 +1809,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Economy",
         "Finance",
@@ -1876,7 +1876,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Statistics"
       ],
@@ -1941,7 +1941,7 @@
       ],
       "first_seen_at": "2026-11-07",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics",
         "Statistics"
@@ -2007,7 +2007,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics",
         "Artificial Intelligence"
@@ -2072,7 +2072,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Data Science"
       ],
@@ -2136,7 +2136,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Data Science",
         "Mathematics"
@@ -2202,7 +2202,7 @@
       ],
       "first_seen_at": "2026-12-13",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Artificial Intelligence",
         "Statistics"
@@ -2267,7 +2267,7 @@
       ],
       "first_seen_at": "2026-11-01",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Data Science"
       ],
@@ -2333,7 +2333,7 @@
       ],
       "first_seen_at": "2026-11-16",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Artificial Intelligence"
       ],
@@ -2398,7 +2398,7 @@
       ],
       "first_seen_at": "2026-11-23",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Data Science",
         "Statistics"
@@ -2464,7 +2464,7 @@
       ],
       "first_seen_at": "2026-11-19",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Finance",
         "Artificial Intelligence"
@@ -2529,7 +2529,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Artificial Intelligence"
       ],
@@ -2588,13 +2588,13 @@
         "galois-representations"
       ],
       "description": "EPSRC-backed multi-year open mathematical research collaboration formalizing the proof of Fermat's Last Theorem in the Lean 4 theorem prover using modular forms and Galois representations.",
-      "participants_count": 1071,
+      "participants_count": null,
       "sources": [
         "open_research_projects"
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -2659,7 +2659,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics",
         "Finance",
@@ -2726,7 +2726,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Artificial Intelligence",
         "Mathematics"
@@ -2793,7 +2793,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics",
         "Statistics"
@@ -2859,7 +2859,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Statistics",
         "Mathematics",
@@ -2924,7 +2924,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -2989,7 +2989,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Statistics",
         "Mathematics",
@@ -3056,7 +3056,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Economy",
         "Mathematics",
@@ -3123,7 +3123,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Economy",
         "Statistics",
@@ -3189,7 +3189,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Finance"
       ],
@@ -3253,7 +3253,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Finance",
         "Mathematics"
@@ -3318,7 +3318,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Finance",
         "Statistics",
@@ -3385,7 +3385,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Economy",
         "Finance"
@@ -3450,7 +3450,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -3508,13 +3508,13 @@
         "measure-theory"
       ],
       "description": "Open formalization of generalized Carleson theorems on doubling metric measure spaces and almost-everywhere convergence of Fourier series in Lean 4.",
-      "participants_count": 119,
+      "participants_count": null,
       "sources": [
         "open_research_projects"
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics",
         "Statistics"
@@ -3579,7 +3579,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Statistics",
         "Artificial Intelligence",
@@ -3639,13 +3639,13 @@
         "polymath"
       ],
       "description": "Large-scale collaborative mathematics project combining human proof engineering, SAT/Vampire ATPs, and Lean 4 to resolve the implication graph of 4,694 equational laws for magmas.",
-      "participants_count": 576,
+      "participants_count": null,
       "sources": [
         "open_research_projects"
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -3710,7 +3710,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics",
         "Statistics"
@@ -3775,7 +3775,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Data Science",
         "Finance",
@@ -3835,13 +3835,13 @@
         "formalization"
       ],
       "description": "Collaborative formalization of the Polynomial Freiman-Ruzsa (Marton's) Conjecture and subsequent entropic additive combinatorics extensions in Lean 4.",
-      "participants_count": 247,
+      "participants_count": null,
       "sources": [
         "open_research_projects"
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -3899,13 +3899,13 @@
         "complex-analysis"
       ],
       "description": "Active collaborative formalization of the Prime Number Theorem with error terms, Wiener-Ikehara Tauberian theorems, and explicit Chebotarev density bounds in Lean 4.",
-      "participants_count": 361,
+      "participants_count": null,
       "sources": [
         "open_research_projects"
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -3969,7 +3969,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Finance",
         "Economy"
@@ -4036,7 +4036,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Economy",
         "Statistics"
@@ -4103,7 +4103,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -4168,7 +4168,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics",
         "Statistics",
@@ -4236,7 +4236,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -4300,7 +4300,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -4366,7 +4366,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Artificial Intelligence"
       ],
@@ -4431,7 +4431,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Data Science"
       ],
@@ -4496,7 +4496,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -4561,7 +4561,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Statistics"
       ],
@@ -4626,7 +4626,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Statistics",
         "Artificial Intelligence",
@@ -4693,7 +4693,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Artificial Intelligence"
       ],
@@ -4758,7 +4758,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Artificial Intelligence",
         "Mathematics",
@@ -4824,7 +4824,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Finance",
         "Statistics",
@@ -4891,7 +4891,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Artificial Intelligence"
       ],
@@ -4955,7 +4955,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Finance"
       ],
@@ -5020,7 +5020,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics",
         "Finance"
@@ -5086,7 +5086,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Statistics"
       ],
@@ -5151,7 +5151,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Finance",
         "Mathematics"
@@ -5219,7 +5219,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Statistics",
         "Mathematics"
@@ -5285,7 +5285,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Economy",
         "Finance"
@@ -5351,7 +5351,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Data Science"
       ],
@@ -5425,7 +5425,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics",
         "Finance",
@@ -5495,7 +5495,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Artificial Intelligence",
         "Statistics"
@@ -5561,7 +5561,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Data Science",
         "Artificial Intelligence"
@@ -5627,7 +5627,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Artificial Intelligence"
       ],
@@ -5691,7 +5691,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Finance",
         "Economy"
@@ -5758,7 +5758,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Statistics",
         "Mathematics",
@@ -5825,7 +5825,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Economy"
       ],
@@ -5890,7 +5890,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Artificial Intelligence",
         "Statistics"
@@ -5956,7 +5956,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Data Science",
         "Artificial Intelligence"
@@ -6021,7 +6021,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Artificial Intelligence",
         "Finance",
@@ -6088,7 +6088,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Economy",
         "Mathematics",
@@ -6156,7 +6156,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Artificial Intelligence"
       ],
@@ -6221,7 +6221,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Economy",
         "Finance"
@@ -6293,7 +6293,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Finance",
         "Mathematics",
@@ -6359,7 +6359,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Economy",
         "Finance"
@@ -6426,7 +6426,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Finance",
         "Mathematics",
@@ -6493,7 +6493,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Data Science"
       ],
@@ -6558,7 +6558,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Economy",
         "Finance"
@@ -6625,7 +6625,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Economy",
         "Finance",
@@ -6692,7 +6692,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Statistics"
       ],
@@ -6757,7 +6757,7 @@
       ],
       "first_seen_at": "2026-11-07",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics",
         "Statistics"
@@ -6823,7 +6823,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics",
         "Artificial Intelligence"
@@ -6888,7 +6888,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Data Science"
       ],
@@ -6952,7 +6952,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Data Science",
         "Mathematics"
@@ -7018,7 +7018,7 @@
       ],
       "first_seen_at": "2026-12-13",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Artificial Intelligence",
         "Statistics"
@@ -7083,7 +7083,7 @@
       ],
       "first_seen_at": "2026-11-01",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Data Science"
       ],
@@ -7149,7 +7149,7 @@
       ],
       "first_seen_at": "2026-11-16",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Artificial Intelligence"
       ],
@@ -7214,7 +7214,7 @@
       ],
       "first_seen_at": "2026-11-23",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Data Science",
         "Statistics"
@@ -7280,7 +7280,7 @@
       ],
       "first_seen_at": "2026-11-19",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Finance",
         "Artificial Intelligence"
@@ -7345,7 +7345,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Artificial Intelligence"
       ],
@@ -7404,13 +7404,13 @@
         "galois-representations"
       ],
       "description": "EPSRC-backed multi-year open mathematical research collaboration formalizing the proof of Fermat's Last Theorem in the Lean 4 theorem prover using modular forms and Galois representations.",
-      "participants_count": 1071,
+      "participants_count": null,
       "sources": [
         "open_research_projects"
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -7475,7 +7475,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics",
         "Finance",
@@ -7542,7 +7542,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Artificial Intelligence",
         "Mathematics"
@@ -7609,7 +7609,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics",
         "Statistics"
@@ -7675,7 +7675,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Statistics",
         "Mathematics",
@@ -7740,7 +7740,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -7805,7 +7805,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Statistics",
         "Mathematics",
@@ -7872,7 +7872,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Economy",
         "Mathematics",
@@ -7939,7 +7939,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Economy",
         "Statistics",
@@ -8005,7 +8005,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Finance"
       ],
@@ -8069,7 +8069,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Finance",
         "Mathematics"
@@ -8134,7 +8134,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Finance",
         "Statistics",
@@ -8201,7 +8201,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Economy",
         "Finance"
@@ -8266,7 +8266,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -8324,13 +8324,13 @@
         "measure-theory"
       ],
       "description": "Open formalization of generalized Carleson theorems on doubling metric measure spaces and almost-everywhere convergence of Fourier series in Lean 4.",
-      "participants_count": 119,
+      "participants_count": null,
       "sources": [
         "open_research_projects"
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics",
         "Statistics"
@@ -8395,7 +8395,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Statistics",
         "Artificial Intelligence",
@@ -8455,13 +8455,13 @@
         "polymath"
       ],
       "description": "Large-scale collaborative mathematics project combining human proof engineering, SAT/Vampire ATPs, and Lean 4 to resolve the implication graph of 4,694 equational laws for magmas.",
-      "participants_count": 576,
+      "participants_count": null,
       "sources": [
         "open_research_projects"
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -8526,7 +8526,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics",
         "Statistics"
@@ -8591,7 +8591,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Data Science",
         "Finance",
@@ -8651,13 +8651,13 @@
         "formalization"
       ],
       "description": "Collaborative formalization of the Polynomial Freiman-Ruzsa (Marton's) Conjecture and subsequent entropic additive combinatorics extensions in Lean 4.",
-      "participants_count": 247,
+      "participants_count": null,
       "sources": [
         "open_research_projects"
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -8715,13 +8715,13 @@
         "complex-analysis"
       ],
       "description": "Active collaborative formalization of the Prime Number Theorem with error terms, Wiener-Ikehara Tauberian theorems, and explicit Chebotarev density bounds in Lean 4.",
-      "participants_count": 361,
+      "participants_count": null,
       "sources": [
         "open_research_projects"
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -8785,7 +8785,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Finance",
         "Economy"
@@ -8852,7 +8852,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Economy",
         "Statistics"
@@ -8919,7 +8919,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -8984,7 +8984,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics",
         "Statistics",
@@ -9052,7 +9052,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -9116,7 +9116,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -9182,7 +9182,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Artificial Intelligence"
       ],
@@ -9247,7 +9247,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Data Science"
       ],
@@ -9312,7 +9312,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics"
       ],
@@ -9377,7 +9377,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Statistics"
       ],
@@ -9442,7 +9442,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Statistics",
         "Artificial Intelligence",
@@ -9509,7 +9509,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Artificial Intelligence"
       ],
@@ -9574,7 +9574,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Artificial Intelligence",
         "Mathematics",
@@ -9640,7 +9640,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Finance",
         "Statistics",
@@ -9707,7 +9707,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Artificial Intelligence"
       ],
@@ -9771,7 +9771,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Finance"
       ],
@@ -9836,7 +9836,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Mathematics",
         "Finance"
@@ -9902,7 +9902,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Statistics"
       ],
@@ -9967,7 +9967,7 @@
       ],
       "first_seen_at": "2026-10-17",
       "is_new": false,
-      "scraped_at": "2026-12-16T01:46:16Z",
+      "scraped_at": "2026-12-16T16:31:47Z",
       "disciplines": [
         "Finance",
         "Mathematics"
